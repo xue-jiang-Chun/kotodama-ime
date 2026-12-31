@@ -8,3 +8,5 @@
 官方網站：https://kotodama.dadoria04.workers.dev
 
 言靈輸入法之服務條款、隱私權政策、免責聲明以官方網站註明之相關項目為準。敬請參照官方網站所列舉之內容。
+
+The Terms of Service, Privacy Policy, and Disclaimer for the Kotodama Input Method are governed by the provisions stated on the official website. Please refer to the content listed on the official website.
